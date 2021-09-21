@@ -1,3 +1,3 @@
-Welcome to my Leaflet-Maps wiki
+# Welcome to my Leaflet-Maps wiki
 
-1. Leaflet Dashboard 
+## 1. Leaflet Dashboard 
