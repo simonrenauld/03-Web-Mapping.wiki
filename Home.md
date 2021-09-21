@@ -15,3 +15,8 @@ Leaflet, Dynamic Charting, Crossfilter, DataTables, MarkerCluster, and Core Java
 
 ![](https://github.com/simonrenauld/Leaflet-Maps/blob/main/01.Leaflet%20Dashboard/images/2021-09-20%20(2).png)
 ![](https://github.com/simonrenauld/Leaflet-Maps/blob/main/01.Leaflet%20Dashboard/images/2021-09-20%20(6).png)
+
+
+## 2. Choropleth map
+
+
