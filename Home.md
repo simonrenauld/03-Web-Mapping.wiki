@@ -2,7 +2,7 @@
 
 ## 1. Leaflet Dashboard 
 
-### To run -> Clone Repository on Visual Studio Code and Open has live server
+**To run -> Clone Repository on Visual Studio Code and Open has live server**
 
 https://github.com/simonrenauld/Leaflet-Maps/tree/main/01.Leaflet%20Dashboard
 
