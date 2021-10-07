@@ -1,4 +1,4 @@
-# Welcome to my Leaflet-Maps wiki
+# Web Mapping wiki
 
 ## 1. Leaflet Dashboard 
 
